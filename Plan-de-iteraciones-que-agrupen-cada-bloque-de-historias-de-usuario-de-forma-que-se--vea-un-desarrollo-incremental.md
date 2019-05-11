@@ -72,3 +72,5 @@
 ### Mostrar estadísticas históricas(5 horas)
 * Mostrar gráfico de avance genético a través de las generaciones(3 horas)
 * Recibir JSON del servidor con estadísticas(2 horas)
+
+# ![](https://i.imgur.com/dwQvp2X.png)
