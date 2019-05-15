@@ -1,1 +1,1 @@
-# 
+Gladiators GBP(Genético, Backtracking, Pathfinding) es una simulación de competencias entre gladiadores que recorren una arena con obtáculos, el primero en llegar al objetivo es el ganador. Mediante uso de poblaciones se pretende ir mejorando a los gladiadores en forma de generaciones para adaptarse a la mejor resistencia posible e intentar superar el desafío antes que la población enemiga.
