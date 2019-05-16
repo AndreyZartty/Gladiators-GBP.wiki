@@ -3,7 +3,7 @@ El algoritmo genético desarrollado consiste en la creación de una población i
 Por otro lado, se realiza el manejo de la resistencia con respecto a los demás atributos del gladiador. 
 
 # A* Pathfinding
--
+El algoritmo A* Pathfinding es un algoritmo utilizado para encontrar el camino entre dos puntos. En este proyecto se utiliza para que uno de los gladiadores escoja el camino que debe tomar desde el punto de inicio hasta la salida de la zona de intimidación. Se le setea un valor mayor al movimiento en diagonal, sin embargo va a ser el preferido por el algoritmo. Este algoritmo también es utilizado por la función de colocación de torres en el laberinto, ya que es necesario verificar que exista mínimo un camino por el cuál el gladiador pueda cruzar. 
 
 # Backtracking Pathfinding
 -
