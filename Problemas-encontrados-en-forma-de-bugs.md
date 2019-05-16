@@ -4,8 +4,11 @@
 ## Problemas del path to goal del Backtracking(resuelto)
 * El problema era que se guardaba todo el recorrido que realizaba en el pathToGoal, por lo que no encontraba la ruta deseada. El problema era similar al del A*, ya que al realizar el algoritmo se guardaban todos los nodos analizados en el pathToGoal. Se resolvió agregando condicionales.
 
-## Dibujo de flechas 
-* No se detecta bien donde deben aparecer las flechas de ataque.
+## Dibujo de flechas(resuelto)
+* No se detecta bien donde deben aparecer las flechas de ataque. 
 
 ## Modificación de gladiadores en listas enlazadas para obtener los mejores(resuelto)
 * El problema era que si se realizaba una copia de la lista y se modificaba la copia también se modificaba la original. Se resolvió ordenando la lista en vez de modificarla y seteando márgenes.
+
+## Pantalla de evoluvión
+* El problema surge de que no se detecta el boolean que desencadena la pantalla de información y de avance genético.
