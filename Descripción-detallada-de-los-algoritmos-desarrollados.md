@@ -6,7 +6,7 @@ Por otro lado, se realiza el manejo de la resistencia con respecto a los demás 
 El algoritmo A* Pathfinding es un algoritmo utilizado para encontrar el camino entre dos puntos. En este proyecto se utiliza para que uno de los gladiadores escoja el camino que debe tomar desde el punto de inicio hasta la salida de la zona de intimidación. Se le setea un valor mayor al movimiento en diagonal, sin embargo va a ser el preferido por el algoritmo. Este algoritmo también es utilizado por la función de colocación de torres en el laberinto, ya que es necesario verificar que exista mínimo un camino por el cuál el gladiador pueda cruzar. 
 
 # Backtracking Pathfinding
--
+Este algoritmo se utiliza para buscar una posible solución a un problema en concreto, en este caso se requiere encontrar un camino de un punto a otro. Mediante prueba y error se encuentra un camino que puede ser el más óptimo o no. Se utilizaron booleanos para encontrar los caminos, mientras el camino permanezca en "True" y consiga llegar al final de esa manera, el camino final será trazado. En caso de encontrar un "False", este se devuelve una casilla hasta encontrar un camino completamente "True"
 
 # BubbleSort
 Este algoritmo de ordenamiento es implementado en la clase List, es utilizado para ordenar los gladiadores de una lista de mayor a menor, según la cantidad de resistencia de los gladiadores dentro de la lista de población.
