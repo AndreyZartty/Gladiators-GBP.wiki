@@ -12,3 +12,6 @@
 
 ## Pantalla de evoluvión
 * El problema surge de que no se detecta el boolean que desencadena la pantalla de información y de avance genético.
+
+## Problema en el tercer turno
+* En la tercera iteración el juego se congela y no continua.
